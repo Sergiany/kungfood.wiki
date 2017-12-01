@@ -1,7 +1,5 @@
 ![KUNGFOOD](https://lh3.googleusercontent.com/_SrTlIDwjUvjBNp3q9flaf0cKEBjcx6cdmFWQCa2XOiUi6NLH39puVadr6VkHzFFwf9RhxZzcwckq_EQheYPSoSeUJDoV4G4DjYOLT4nFbi6NUGWEPvWmrL4qK6lJmA5AjiDfEul7OZK4RQg9h4nUs-mKuYd5TZe2ft_TlE7Kv4vHRaWkqEkp1u9_yjgwDvBQpZytjCH-zet4lY_6kE7bmXOohBO6MiTbjQ1qjQLFxJOfYSHDm-03WJPizDDJroX62VzEMS0RSOuOt3pyeOe6QYSSEIeOnGx1wqPYclLSd-Mlr3NuPcmzpNMf5OQfgwfO2srFPD8U-1qu2it8cTJBub1G7Ela3G2Rn-_JRPe65jrfIIx4l04RJUJtj8GB20ILqliveQEPD6wlCx51xxvR7TnZ6v4NmkHv0dqvQV6u1lXDgPlu2rDXcjoIB4sZYCc5rYAMLZjMEzBLMd2E6T_u4WoTTUwZZWGY63Pis10esZqeTh6mZW85QTJ4TLwjhy4SZqrd-jWwUODVJNjlXGI-w9xnALOBnczVVyRtxXK7uYQGlnhaeKSaNJQ3dMVGEX55LKRQyK9TEJvuIl0gZ-tgTCHY1un8nUhGenR7XkPSg=w390-h361-no)
 
-Welcome to the KungFood wiki!
-
 # Kung Food
 
 O Sistema Kung Food será um sistema de cadastro para empresas de Fast Food, onde o sistema será capaz de realizar cadastro de produtos e mostrar seus valores e descrições dos mesmos para o cliente, sendo somente os funcionários sendo capaz de cadastrar, editar ou remover um produto. 
