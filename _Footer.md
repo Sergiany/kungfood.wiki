@@ -1,0 +1,1 @@
+© KUNG FOOD - Desenvolvido por Ana Carolina, Michael e Sergiany - 2017
