@@ -1,4 +1,6 @@
 # Papéis da Equipe
+`<table>
+<thead>
 <tr>
 <th>Equipe</th>
 <th>Definição dos Papéis</th>
