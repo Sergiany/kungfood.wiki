@@ -1,7 +1,4 @@
 # Papéis da Equipe
-***
-`<table>
-<thead>
 <tr>
 <th>Equipe</th>
 <th>Definição dos Papéis</th>
@@ -33,10 +30,6 @@
 </table>`
 
 # Matriz de Competências
-
-***
-
-
 `<table>
 <thead>
 <tr>
