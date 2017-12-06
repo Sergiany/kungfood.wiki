@@ -1,0 +1,1 @@
+[RELATORIO DE TESTE E TESTE DE UNIDADE - KUNGFOOD](https://docs.google.com/document/d/1sXznLiOwsPgN6D0JDxMZ0VP-y3YDlQmiFYcqe5Pa5bQ/edit?usp=sharing)
