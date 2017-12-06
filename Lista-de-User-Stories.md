@@ -15,10 +15,9 @@
 
 ## US03 - Implementar a funcionalidade de cadastro do cardápio
 	TA1 - O administrador loga no sistema e clica para cadastrar o cardápio, logo em seguida, o sistema gera uma página que contém os campos Nome do prato, descrição do prato e o valor do prato, após inserir todos os dados, o administrador clica em salvar e o sistema gera uma mensagem “Cardápio atualizado com sucesso”.
-	TA2 - O sistema deverá ter um botão para atualizar o cardápio.
-	TA3 - Assim que o usuário clique em “Consultar cardápio”, o sistema irá gerar uma tela contendo todas as informações de todos os pratos cadastrados no sistema.
-	TA4 - Somente o administrador poderá excluir um prato do cardápio a partir na tela de consulta.
-	TA5 - O sistema deverá permitir que o valor do prato seja alterado a partir da tela de consulta, porém, somente o administrador terá essa opção.
+	TA2 - Assim que o usuário clique em “Consultar cardápio”, o sistema irá gerar uma tela contendo todas as informações de todos os pratos cadastrados no sistema.
+	TA3 - Somente o administrador poderá excluir um prato do cardápio a partir na tela de consulta.
+	TA4 - O sistema deverá permitir que o valor do prato seja alterado a partir da tela de consulta, porém, somente o administrador terá essa opção.
 
 ## US04 - Implementar a emissão de relatórios
 	TA1 - O sistema deve ter um campo específico para emissão de relatório, esse botão deve ficar na tela inicial com o nome de emisso de relatório.
