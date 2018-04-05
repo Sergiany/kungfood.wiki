@@ -1,1 +1,1 @@
-© KUNG FOOD - Desenvolvido por Ana Carolina, Michael e Sergiany - 2017
+© KUNG FOOD - Desenvolvido por Ana Carolina, Artur Carlos, Emanuel Costa, Michael e Sergiany - 2018
