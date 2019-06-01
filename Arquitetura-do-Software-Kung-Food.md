@@ -1,1 +1,1 @@
-![](https://imgur.com/a/umygH)
+![Arquitetura](https://imgur.com/a/umygH)
